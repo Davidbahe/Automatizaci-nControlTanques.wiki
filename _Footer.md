@@ -62,6 +62,10 @@ contador_tiempo_llenado_tanques| TON | Temp. Llenado de tanques 1 y 2 | OUTPUT |
 ![image](https://user-images.githubusercontent.com/62405298/162216690-96f3ee75-a403-4b31-84ce-03e85d2993fb.png)
 
 ## Desarrollo del código en OpenPLC
+![image](https://user-images.githubusercontent.com/62405298/162238061-7adf6311-f412-410f-aecb-d9c3055a1e85.png)
+![image](https://user-images.githubusercontent.com/62405298/162238124-f8d5445f-f17b-4b29-b60f-c60166724a3b.png)
+![image](https://user-images.githubusercontent.com/62405298/162238157-ccb649e9-3dc9-48f8-9381-9fdd8bcd5a2f.png)
+![image](https://user-images.githubusercontent.com/62405298/162238180-dae2697e-8f19-4ac0-91d3-c9283b1fe88f.png)
 
 
 # Etapa de Implementación 
@@ -74,6 +78,8 @@ Propuesta grafica realizada en Tinker CAD para la demostración del circuito ele
 ![image](https://user-images.githubusercontent.com/62405298/162230365-07badc9e-7d48-4cda-b0dc-9bd2db25712c.png)
 
 Aspecto físico del circuito
+
+![image](https://user-images.githubusercontent.com/62405298/162238236-5e65ac9d-c121-41a1-a04a-f541dc335b9d.png)
 ![image](https://user-images.githubusercontent.com/62405298/162237011-a70513ef-3d67-47b5-8409-5c147ff5faa5.png)
 
 
