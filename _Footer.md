@@ -26,31 +26,31 @@ Propuesta grafica realizada en tinker cad para la demostración del circuito con
 _Prototipo físico_
 
 Se desarrolla la declaración de las variables a utilizar en el simulador CODESYS. 
-| Nombre de la Variable | Tipo de variable | Descripción | 
-| ------------- | ------------- | ------------- |
-| Boton_Inicio | BOOL| Iniciar el sistema, variable de entrada |
-| Boton_Apagado | BOOL|Bloqueo del sistema en caso de emergencia, variable de entrada|
-|Motobomba_1 | BOOL ||
-|Motobomba_2| BOOL||
-contador_tiempo_llenado_tanques| TON ||
-|guarda_tiempo_lleva_llenado_tanques| TIME ||
-|sensor_Nivel_Tanque_1| BOOL ||
-|sensor_Nivel_Tanque_2| BOOL ||
-|Valvula_1| BOOL ||
-|Valvula_2| BOOL ||
-|Valvula_3| BOOL||
-|sensor_Nivel_Tanque_3| BOOL ||
-|contador_tiempo_llenado_tanque| TON  ||
-|guarda_tiempo_llenado_tanque_principal| TIME ||
-|Mezcladora| BOOL ||
-|contador_tiempo_mezclador| TON||
-|guarda_tiempo_mezclador| TIME||
-|contador_tiempo_vaciar_tanque_principal| TON ||
-|guarda_tiempo_vaciar_tanque_principal| TIME ||
-|contador_times_sistema| CTU ||
-|cuenta_veces_lleva| INT||
-|reinicio| BOOL||
-|reinicio_sys| BOOL||
+| Nombre de la Variable | Tipo de variable | Descripción | Atributo |
+| ------------- | ------------- | ------------- | ------------- |
+| Boton_Inicio | BOOL| Iniciar el sistema, variable de entrada | INPUT| 
+| Boton_Apagado | BOOL| Bloqueo del sistema en caso de emergencia, variable de entrada| INPUT |
+|Motobomba_1 | BOOL | Encendido y apagado de la motobomba | INPUT
+|Motobomba_2| BOOL| Encendido y apagado de la motobomba  | INPUT
+contador_tiempo_llenado_tanques| TON | Temp. Llenado de tanques 1 y 2 | OUTPUT | 
+|guarda_tiempo_lleva_llenado_tanques| TIME | Guarda el tiempo de llenado de los tanques 1 y 2 | OUTPUT | 
+|sensor_Nivel_Tanque_1| BOOL | Sensor de nivel lleno del tanque | INPUT |
+|sensor_Nivel_Tanque_2| BOOL | Sensor de nivel lleno del tanque | INPUT |
+|Valvula_1| BOOL | Abrir y cerrar la válvula | INPUT |
+|Valvula_2| BOOL |Abrir y cerrar la válvula | INPUT |
+|Valvula_3| BOOL| Abrir y cerrar la válvula | INPUT |
+|sensor_Nivel_Tanque_3| BOOL | Sensor de nivel lleno del tanque | INPUT |
+|contador_tiempo_llenado_tanque| TON |  Temp. Llenado de tanque 3 | OUTPUT |
+|guarda_tiempo_llenado_tanque_principal| TIME | Guarda el tiempo de llenado de los tanque 3 | OUTPUT | 
+|Mezcladora| BOOL | Encendido y apagado del motor del mezclador | INPUT |
+|contador_tiempo_mezclador| TON| Temp. del tiempo del mezclador encendido | OUTPUT | 
+|guarda_tiempo_mezclador| TIME| Guarda tiempo del mezclador al terminar | OUTPUTD | 
+|contador_tiempo_vaciar_tanque_principal| TON |Temp. del tiempo para vaciar el tanque 3 | OUTPUT |
+|guarda_tiempo_vaciar_tanque_principal| TIME | Guarda el tiempo al vaciar el tanque 3 | OUTPUT |
+|contador_times_sistema| CTU | Lleva la cuenta de los ciclos de sistema completo | OUTPUT | 
+|cuenta_veces_lleva| INT| Suma la cuenta de los ciclos del sistema | OUTPUT | 
+|reinicio| BOOL|  | INPUT |
+|reinicio_sys| BOOL| Relay para no pasar energia y reniciarlo| INPUT |
 
 Desarrollo de código en CODESYS
 
