@@ -11,14 +11,22 @@ Se deben tener en cuenta los siguientes requerimientos para el desarrollo del pr
 4.Por medio de un prototipo funcional, se debe demostrar al Gerentede la empresalas funcionalidades de laautomatización diseñaday desarrolladapara el proceso descrito.Para el montaje físicodel prototipo,utilice unaplataforma que soporte OpenPLC(el cual correrá la lógica Ladderdesarrollada), pulsadores, ledsy servo motor(es).5.La programación del PLC se debe realizar en lenguaje Laddery empleando una aproximación de proceso controlado por tiempo.
 
 ![imagen_2022-04-06_203602](https://user-images.githubusercontent.com/62405298/162102739-1a890cd7-221f-4a7f-a176-9759f4686216.png).
-_Proceso en estudio_
+_Proceso en estudio_.
 
+Partiendo de esto se puede identificar lo podemos realizar en los software implementados en clase, además de la propuesta grafica realizada en tinker cad para la demostración del circuito con Arduino. 
 
+ 
 ![imagen_2022-04-06_203026](https://user-images.githubusercontent.com/62405298/162102155-785f90cc-2d95-4bce-afe4-8fc7d7245467.png)
 _Prototipo físico_
 
 # Etapa de Desarrollo 
-
+Se desarrolla la declaración de las variables a utilizar en el simulador CODESYS. 
+| Nombre de la Variable | Tipo de variable | Descripción | 
+| ------------- | ------------- | ------------- |
+| Boton_Inicio | Bool | Iniciar el sistema, variable de entrada |
+| Boton_Apagado | Bool |Bloqueo del sistema en caso de emergencia, variable de entrada|
+|Motobomba_1 | Bool ||
+|Motobomba_2| Bool ||
 # Etapa de Implementación 
 
 ## Demostración de circuito en Arduino 
