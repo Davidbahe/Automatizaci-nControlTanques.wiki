@@ -6,6 +6,12 @@ Se deben tener en cuenta los siguientes requerimientos para el desarrollo del pr
 ![imagen_2022-04-06_203602](https://user-images.githubusercontent.com/62405298/162102739-1a890cd7-221f-4a7f-a176-9759f4686216.png).
 _Proceso en estudio_.
 
+##  Diagrama de secuencia del proceso.
+
+![Untitled Diagram drawio](https://user-images.githubusercontent.com/62405298/162227493-21766986-e500-402f-ac41-2c588730e6c1.png)
+
+## Requerimientos del sistema. 
+
 1. Automatizar el proceso utilizando PLC, sensores y actuadores.
 
 2.La automatización debe permitir al operador iniciar el procesoy pararlo en caso de emergenciadesde una interfazHMI (Human Machine Interface)y por medio de interruptoresfísicos.
