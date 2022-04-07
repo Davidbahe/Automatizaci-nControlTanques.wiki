@@ -77,9 +77,10 @@ Propuesta grafica realizada en Tinker CAD para la demostración del circuito ele
  
 ![image](https://user-images.githubusercontent.com/62405298/162230365-07badc9e-7d48-4cda-b0dc-9bd2db25712c.png)
 
-Aspecto físico del circuito
+## Montaje físico del circuito electrónico
 
 ![image](https://user-images.githubusercontent.com/62405298/162238236-5e65ac9d-c121-41a1-a04a-f541dc335b9d.png)
 ![image](https://user-images.githubusercontent.com/62405298/162237011-a70513ef-3d67-47b5-8409-5c147ff5faa5.png)
 
+Al terminar el montaje se conecta la placa Arduino al computador y se ejecuta.
 
