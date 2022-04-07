@@ -1,4 +1,5 @@
-> # Etapa de Diseño
+>### David Fernando Barragán Hernández, Juan Diego Caicedo Castro, Vanesa García
+ # Etapa de Diseño
 Para la etapa de diseño se tuvo en cuenta la siguiente información proporcionada en el  enunciado del cliente.
 Se deben tener en cuenta los siguientes requerimientos para el desarrollo del proyecto: 
 
