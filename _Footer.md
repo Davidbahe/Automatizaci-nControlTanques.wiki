@@ -2,7 +2,10 @@
 Para la etapa de diseño se tuvo en cuenta la siguiente información proporcionada en el  enunciado del cliente.
 Se deben tener en cuenta los siguientes requerimientos para el desarrollo del proyecto: 
 
-1Automatizar el proceso utilizando PLC, sensores y actuadores.
+![imagen_2022-04-06_203602](https://user-images.githubusercontent.com/62405298/162102739-1a890cd7-221f-4a7f-a176-9759f4686216.png).
+_Proceso en estudio_.
+
+1. Automatizar el proceso utilizando PLC, sensores y actuadores.
 
 2.La automatización debe permitir al operador iniciar el procesoy pararlo en caso de emergenciadesde una interfazHMI (Human Machine Interface)y por medio de interruptoresfísicos.
 
@@ -11,15 +14,16 @@ Se deben tener en cuenta los siguientes requerimientos para el desarrollo del pr
 4.Por medio de un prototipo funcional, se debe demostrar al Gerentede la empresalas funcionalidades de laautomatización diseñaday desarrolladapara el proceso descrito.Para el montaje físicodel prototipo,utilice unaplataforma que soporte OpenPLC(el cual correrá la lógica Ladderdesarrollada), pulsadores, leds y servo motor(es).5.La programación del PLC se debe realizar en lenguaje Laddery empleando una aproximación de proceso controlado por tiempo.
 
 
-Partiendo de esto se puede identificar lo podemos realizar en los software implementados en clase, además de la propuesta grafica realizada en tinker cad para la demostración del circuito con Arduino. 
+# Etapa de Desarrollo 
 
+Visualización HMI de CODESYS:
+
+![imagen_2022-04-07_072730](https://user-images.githubusercontent.com/62405298/162198414-438c6ebd-fed1-4913-8fdb-fdea462f48e8.png)
+
+Propuesta grafica realizada en tinker cad para la demostración del circuito con Arduino. 
  
 ![imagen_2022-04-06_203026](https://user-images.githubusercontent.com/62405298/162102155-785f90cc-2d95-4bce-afe4-8fc7d7245467.png)
 _Prototipo físico_
-
-# Etapa de Desarrollo 
-![imagen_2022-04-06_203602](https://user-images.githubusercontent.com/62405298/162102739-1a890cd7-221f-4a7f-a176-9759f4686216.png).
-_Proceso en estudio_.
 
 Se desarrolla la declaración de las variables a utilizar en el simulador CODESYS. 
 | Nombre de la Variable | Tipo de variable | Descripción | 
