@@ -54,7 +54,7 @@ contador_tiempo_llenado_tanques| TON ||
 
 Desarrollo de código en CODESYS
 
-![image](https://user-images.githubusercontent.com/62405298/162216360-46a18215-bb52-4e86-aaca-0a7a2ae9be3a.png)
+![image](https://user-images.githubusercontent.com/62405298/162216959-5bdb72ef-4852-4c7b-80b4-af5e6be4f42a.png)
 ![image](https://user-images.githubusercontent.com/62405298/162216452-7446ef3a-14ff-4a10-a18d-6f3983f0c5b7.png)
 ![image](https://user-images.githubusercontent.com/62405298/162216568-f2ab067f-1193-46c7-add1-1c4dfb82bdb2.png)
 ![image](https://user-images.githubusercontent.com/62405298/162216690-96f3ee75-a403-4b31-84ce-03e85d2993fb.png)
