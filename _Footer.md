@@ -27,6 +27,9 @@ Se desarrolla la declaración de las variables a utilizar en el simulador CODESY
 | Boton_Apagado | Bool |Bloqueo del sistema en caso de emergencia, variable de entrada|
 |Motobomba_1 | Bool ||
 |Motobomba_2| Bool ||
+|Motobomba_2| Bool ||
+|Motobomba_2| Bool ||
+|Motobomba_2| Bool ||
 # Etapa de Implementación 
 
 ## Demostración de circuito en Arduino 
