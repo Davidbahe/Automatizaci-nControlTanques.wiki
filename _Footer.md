@@ -23,13 +23,30 @@ _Prototipo físico_
 Se desarrolla la declaración de las variables a utilizar en el simulador CODESYS. 
 | Nombre de la Variable | Tipo de variable | Descripción | 
 | ------------- | ------------- | ------------- |
-| Boton_Inicio | Bool | Iniciar el sistema, variable de entrada |
-| Boton_Apagado | Bool |Bloqueo del sistema en caso de emergencia, variable de entrada|
-|Motobomba_1 | Bool ||
-|Motobomba_2| Bool ||
-|Motobomba_2| Bool ||
-|Motobomba_2| Bool ||
-|Motobomba_2| Bool ||
+| Boton_Inicio | BOOL| Iniciar el sistema, variable de entrada |
+| Boton_Apagado | BOOL|Bloqueo del sistema en caso de emergencia, variable de entrada|
+|Motobomba_1 | BOOL ||
+|Motobomba_2| BOOL||
+contador_tiempo_llenado_tanques| TON ||
+|guarda_tiempo_lleva_llenado_tanques| TIME ||
+|sensor_Nivel_Tanque_1| BOOL ||
+|sensor_Nivel_Tanque_2| BOOL ||
+|Valvula_1| BOOL ||
+|Valvula_2| BOOL ||
+|Valvula_3| BOOL||
+|sensor_Nivel_Tanque_3| BOOL ||
+|contador_tiempo_llenado_tanque| TON  ||
+|guarda_tiempo_llenado_tanque_principal| TIME ||
+|Mezcladora| BOOL ||
+|contador_tiempo_mezclador| TON||
+|guarda_tiempo_mezclador| TIME||
+|contador_tiempo_vaciar_tanque_principal| TON ||
+|guarda_tiempo_vaciar_tanque_principal| TIME ||
+|contador_times_sistema| CTU ||
+|cuenta_veces_lleva| INT||
+|reinicio| BOOL||
+|reinicio_sys| BOOL||
+
 # Etapa de Implementación 
 
 ## Demostración de circuito en Arduino 
