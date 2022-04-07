@@ -68,10 +68,10 @@ contador_tiempo_llenado_tanques| TON | Temp. Llenado de tanques 1 y 2 | OUTPUT |
 
 ## Tinker CAD
 
-Propuesta grafica realizada en Tinker CAD para la demostración del circuito electrónico con Arduino. 
+Propuesta grafica realizada en Tinker CAD para la demostración del circuito electrónico con Arduino.
  
-![imagen_2022-04-06_203026](https://user-images.githubusercontent.com/62405298/162102155-785f90cc-2d95-4bce-afe4-8fc7d7245467.png)
-_Prototipo físico_
+![image](https://user-images.githubusercontent.com/62405298/162230365-07badc9e-7d48-4cda-b0dc-9bd2db25712c.png)
+
 
 ## Demostración de circuito en Arduino 
 
