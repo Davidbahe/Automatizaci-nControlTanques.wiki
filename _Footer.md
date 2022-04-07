@@ -14,11 +14,11 @@ _Proceso en estudio_.
 
 1. Automatizar el proceso utilizando PLC, sensores y actuadores.
 
-2.La automatización debe permitir al operador iniciar el procesoy pararlo en caso de emergenciadesde una interfazHMI (Human Machine Interface)y por medio de interruptoresfísicos.
+2.La automatización debe permitir al operador iniciar el proceso y pararlo en caso de emergencia desde una interfaz HMI (Human Machine Interface)y por medio de interruptores físicos.
 
-3.ElHMI  debe proporcionar en  tiempo  real los  estadosde  cada  etapadel  proceso(por  medio  de “animaciones”),de sensores y actuadores(por medio de indicadores luminosos), i.e., un HMI que simule claramente la automatización del proceso. El HMI se debe desarrollaren Codesys. 
+3.ElHMI  debe proporcionar en  tiempo  real los  estados de  cada  etapa del  proceso(por  medio  de “animaciones”),de sensores y actuadores(por medio de indicadores luminosos), i.e., un HMI que simule claramente la automatización del proceso. El HMI se debe desarrollaren CODESYS. 
 
-4.Por medio de un prototipo funcional, se debe demostrar al Gerentede la empresalas funcionalidades de laautomatización diseñaday desarrolladapara el proceso descrito.Para el montaje físicodel prototipo,utilice unaplataforma que soporte OpenPLC(el cual correrá la lógica Ladderdesarrollada), pulsadores, leds y servo motor(es).5.La programación del PLC se debe realizar en lenguaje Laddery empleando una aproximación de proceso controlado por tiempo.
+4.Por medio de un prototipo funcional, se debe demostrar al Gerente de la empresa las funcionalidades de la automatización diseñada y desarrollada para el proceso descrito. Para el montaje físico del prototipo, utilice una plataforma que soporte OpenPLC(el cual correrá la lógica Ladder desarrollada), pulsadores, leds y servo motor(es).5.La programación del PLC se debe realizar en lenguaje Ladder y empleando una aproximación de proceso controlado por tiempo.
 
 
 # Etapa de Desarrollo 
@@ -26,11 +26,6 @@ _Proceso en estudio_.
 Visualización HMI de CODESYS:
 
 ![imagen_2022-04-07_072730](https://user-images.githubusercontent.com/62405298/162198414-438c6ebd-fed1-4913-8fdb-fdea462f48e8.png)
-
-Propuesta grafica realizada en tinker cad para la demostración del circuito con Arduino. 
- 
-![imagen_2022-04-06_203026](https://user-images.githubusercontent.com/62405298/162102155-785f90cc-2d95-4bce-afe4-8fc7d7245467.png)
-_Prototipo físico_
 
 Se desarrolla la declaración de las variables a utilizar en el simulador CODESYS. 
 | Nombre de la Variable | Tipo de variable | Descripción | Atributo |
@@ -57,19 +52,26 @@ contador_tiempo_llenado_tanques| TON | Temp. Llenado de tanques 1 y 2 | OUTPUT |
 |contador_times_sistema| CTU | Lleva la cuenta de los ciclos de sistema completo | OUTPUT | 
 |cuenta_veces_lleva| INT| Suma la cuenta de los ciclos del sistema | OUTPUT | 
 |reinicio| BOOL|  | INPUT |
-|reinicio_sys| BOOL| Relay para no pasar energia y reniciarlo| INPUT |
+|reinicio_sys| BOOL| Relay para no pasar energía y reiniciarlo| INPUT |
 
-Desarrollo de código en CODESYS
+## Desarrollo del codigo en CODESYS Ladder
 
 ![image](https://user-images.githubusercontent.com/62405298/162216959-5bdb72ef-4852-4c7b-80b4-af5e6be4f42a.png)
 ![image](https://user-images.githubusercontent.com/62405298/162216452-7446ef3a-14ff-4a10-a18d-6f3983f0c5b7.png)
 ![image](https://user-images.githubusercontent.com/62405298/162216568-f2ab067f-1193-46c7-add1-1c4dfb82bdb2.png)
 ![image](https://user-images.githubusercontent.com/62405298/162216690-96f3ee75-a403-4b31-84ce-03e85d2993fb.png)
 
+## Desarrollo del código en OpenPLC
+
 
 # Etapa de Implementación 
 
+## Tinker CAD
 
+Propuesta grafica realizada en Tinker CAD para la demostración del circuito electrónico con Arduino. 
+ 
+![imagen_2022-04-06_203026](https://user-images.githubusercontent.com/62405298/162102155-785f90cc-2d95-4bce-afe4-8fc7d7245467.png)
+_Prototipo físico_
 
 ## Demostración de circuito en Arduino 
 
