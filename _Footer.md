@@ -1,8 +1,14 @@
-# Etapa de Diseño
+> # Etapa de Diseño
 Para la etapa de diseño se tuvo en cuenta la siguiente información proporcionada en el  enunciado del cliente.
 Se deben tener en cuenta los siguientes requerimientos para el desarrollo del proyecto: 
+
 1Automatizar el proceso utilizando PLC, sensores y actuadores.
-2.La automatización debe permitir al operador iniciar el procesoy pararlo en caso de emergenciadesde una interfazHMI (Human Machine Interface)y por medio de interruptoresfísicos.3.ElHMI  debe proporcionar en  tiempo  real los  estadosde  cada  etapadel  proceso(por  medio  de “animaciones”),de sensores y actuadores(por medio de indicadores luminosos), i.e., un HMI que simule claramente la automatización del proceso. El HMI se debe desarrollaren Codesys. 4.Por medio de un prototipo funcional, se debe demostrar al Gerentede la empresalas funcionalidades de laautomatización diseñaday desarrolladapara el proceso descrito.Para el montaje físicodel prototipo,utilice unaplataforma que soporte OpenPLC(el cual correrá la lógica Ladderdesarrollada), pulsadores, ledsy servo motor(es).5.La programación del PLC se debe realizar en lenguaje Laddery empleando una aproximación de proceso controlado por tiempo.
+
+2.La automatización debe permitir al operador iniciar el procesoy pararlo en caso de emergenciadesde una interfazHMI (Human Machine Interface)y por medio de interruptoresfísicos.
+
+3.ElHMI  debe proporcionar en  tiempo  real los  estadosde  cada  etapadel  proceso(por  medio  de “animaciones”),de sensores y actuadores(por medio de indicadores luminosos), i.e., un HMI que simule claramente la automatización del proceso. El HMI se debe desarrollaren Codesys. 
+
+4.Por medio de un prototipo funcional, se debe demostrar al Gerentede la empresalas funcionalidades de laautomatización diseñaday desarrolladapara el proceso descrito.Para el montaje físicodel prototipo,utilice unaplataforma que soporte OpenPLC(el cual correrá la lógica Ladderdesarrollada), pulsadores, ledsy servo motor(es).5.La programación del PLC se debe realizar en lenguaje Laddery empleando una aproximación de proceso controlado por tiempo.
 
 ![imagen_2022-04-06_203602](https://user-images.githubusercontent.com/62405298/162102739-1a890cd7-221f-4a7f-a176-9759f4686216.png).
 _Proceso en estudio_
