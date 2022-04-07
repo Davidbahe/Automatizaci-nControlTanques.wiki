@@ -73,6 +73,7 @@ Propuesta grafica realizada en Tinker CAD para la demostración del circuito ele
  
 ![image](https://user-images.githubusercontent.com/62405298/162230365-07badc9e-7d48-4cda-b0dc-9bd2db25712c.png)
 
-
+Aspecto físico del circuito
+![image](https://user-images.githubusercontent.com/62405298/162237011-a70513ef-3d67-47b5-8409-5c147ff5faa5.png)
 
 
